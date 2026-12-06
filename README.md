@@ -8,6 +8,7 @@ My current focus is turning project ideas into complete, documented products: re
 
 | Project | What it demonstrates |
 | --- | --- |
+| [KnowledgeDesk](https://github.com/Jahnavi-16/KnowledgeDesk) · [Live demo](https://knowledge-desk-eight.vercel.app) | Source-grounded document Q&A with PDF ingestion, private Supabase storage, indexed retrieval, Gemini summaries, citations, duplicate updates, and safe guardrails |
 | [ECommerce Front End](https://github.com/Jahnavi-16/ECommerce-FrontEnd) | Responsive storefront UI with semantic HTML, CSS, vanilla JavaScript, product navigation, and static-site validation |
 | [Next.js Dashboard](https://github.com/Jahnavi-16/nextjs-dashboard) | App Router, credentials authentication, PostgreSQL queries, server actions, Zod validation, protected routes, and Vercel deployment |
 | [React Todo with Backend](https://github.com/Jahnavi-16/To-Do-React-With-Backend) | React client, Express REST API, PostgreSQL persistence, CRUD flows, client builds, and server checks |
@@ -20,7 +21,7 @@ My current focus is turning project ideas into complete, documented products: re
 - PostgreSQL and SQL
 - Tailwind CSS and responsive UI patterns
 - NextAuth, Passport, OAuth, and session-based authentication
-- GitHub Actions, Vercel, npm, and pnpm
+- GitHub Actions, Vercel, Supabase, npm, and pnpm
 
 ## How I work
 
