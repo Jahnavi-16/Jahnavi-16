@@ -17,7 +17,7 @@ My current focus is turning project ideas into complete, documented products: re
 
 - TypeScript, JavaScript, React, Next.js
 - Node.js, Express, REST APIs
-- PostgreSQL, Supabase, and SQL
+- PostgreSQL, Supabase, Gemini, and SQL
 - Tailwind CSS and responsive UI patterns
 - NextAuth, Passport, OAuth, and session-based authentication
 - GitHub Actions, GitLab CI/CD, Vercel, npm, and pnpm
